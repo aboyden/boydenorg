@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andrew Boyden</title>
-<meta name="description" content="Andrew Boyden's home page: old British cars, flying, watches and homemade wine.">
+<meta name="description" content="Andrew Boyden's home page: old British cars and flying.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 5 5'%3E%3Cpath fill='%23dc9a26' d='M0 0h1v5H0z'/%3E%3Cpath fill='%238f1a22' d='M1 0h1v5H1z'/%3E%3Cpath fill='%23125f70' d='M2 0h1v5H2z'/%3E%3Cpath fill='%23123f30' d='M3 0h1v5H3z'/%3E%3Cpath fill='%2336203d' d='M4 0h1v5H4z'/%3E%3C/svg%3E">
 <style>
@@ -17,7 +17,7 @@ body{font:400 1.0625rem/1.5 "Cabin","Gill Sans",sans-serif;color:#000;background
 
 header{padding:clamp(1.5rem,4vh,3rem) var(--edge) clamp(1.25rem,3.5vh,2.5rem);display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.75rem 3rem}
 h1{font:400 clamp(3.25rem,10.4vw,10.5rem)/.86 "Caslon","Big Caslon",serif;letter-spacing:-.025em;margin-left:-.04em}
-header p{max-width:17rem;font-size:clamp(1.0625rem,1.3vw,1.25rem);line-height:1.4;padding-bottom:.35em}
+header p{max-width:17rem;text-wrap:balance;font-size:clamp(1.0625rem,1.3vw,1.25rem);line-height:1.4;padding-bottom:.35em}
 
 .chart{flex:1;display:flex;min-height:29rem}
 .chip{position:relative;flex:1 1 0;min-width:0;overflow:hidden;background:var(--c);color:var(--t,#fff);transition:flex-grow .65s cubic-bezier(.3,.8,.25,1)}
@@ -29,10 +29,11 @@ header p{max-width:17rem;font-size:clamp(1.0625rem,1.3vw,1.25rem);line-height:1.
 .tulip{--c:#36203d;--d:#26142c;--l:#62426c}
 
 .chip svg{position:absolute;right:-3rem;top:1.5rem;height:calc(100% - 3rem);width:auto;max-width:none;pointer-events:none}
-.gold svg,.green svg{height:calc(100% - 12rem);right:1.75rem}
+.gold svg{height:calc(100% - 12rem);right:1.75rem}
 .chip:not(.open) svg{opacity:.3}
 .chip svg{transition:opacity .4s}
 
+div.chip .paint{left:clamp(1rem,1.6vw,1.75rem)}
 h2{font:inherit}
 .chip button{all:unset;box-sizing:border-box;position:absolute;inset:0;z-index:1;cursor:pointer;padding:1.25rem clamp(1rem,1.6vw,1.75rem);display:flex;flex-direction:column;justify-content:flex-end}
 .chip button:focus-visible{outline:3px solid var(--t,#fff);outline-offset:-9px}
@@ -53,6 +54,7 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
   .name{font-size:2rem}
   .text{left:var(--edge);bottom:1.3rem;width:auto;right:var(--edge);max-width:24rem}
   .paint{right:var(--edge);top:1.9rem}
+  div.chip .paint{left:auto}
   .open .paint{right:auto;top:1.25rem}
   .chip svg{height:12.5rem;top:1.25rem;right:var(--edge)}
   .chip:not(.open) svg{opacity:0}
@@ -63,7 +65,7 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
 <body>
 <header>
   <h1>Andrew Boyden</h1>
-  <p>Old British cars, small airplanes, watches and homemade wine.</p>
+  <p>Old British cars and small airplanes.</p>
 </header>
 
 <main class="chart">
@@ -109,38 +111,16 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
     <p class="text">I’m a private pilot in Central Texas, now studying for the instrument rating.</p>
   </section>
 
-  <section class="chip green">
-    <svg viewBox="0 0 400 400" aria-hidden="true">
-      <circle cx="200" cy="200" r="190" fill="var(--d)"/><circle cx="200" cy="200" r="190" fill="none" stroke="var(--l)" stroke-width="5"/>
-      <g id="ticks" stroke="#fff"></g>
-      <g id="h24" fill="#fff" font-family="Cabin,sans-serif" font-size="15" text-anchor="middle"></g>
-      <g id="gmt"><path d="M198.500 200V96h3v104z" fill="#dc9a26"/><path d="M200 78l9 20h-18z" fill="#dc9a26"/></g>
-      <path id="hr" d="M193 214 195 106l5-9 5 9 2 108z" fill="#fff"/>
-      <path id="mn" d="M194.500 218 197 52l3-8 3 8 2.500 166z" fill="#fff"/>
-      <path id="sc" d="M199 238V40h2v198z" fill="var(--l)"/>
-      <circle cx="200" cy="200" r="9" fill="#fff"/><circle cx="200" cy="200" r="3.500" fill="var(--d)"/>
-    </svg>
-    <h2><button><span class="paint">Green Mallard</span><span class="name">Watches</span></button></h2>
-    <p class="text">I collect them old and new, and I’m always looking for a good vintage English one. This dial runs on Texas time, and its gold hand shows the hour in England.</p>
-  </section>
+  <div class="chip green"><span class="paint">Green Mallard</span></div>
 
-  <section class="chip tulip">
-    <svg viewBox="0 0 400 400" aria-hidden="true">
-      <path d="M126 20h148q26 92 6 142-20 50-80 56-60-6-80-56-20-50 6-142z" fill="var(--l)"/>
-      <path d="M113 112h174q3 30-7 50-20 50-80 56-60-6-80-56-10-20-7-50z" fill="#8f1a22"/>
-      <ellipse cx="200" cy="112" rx="87" ry="9" fill="#b63a40"/>
-      <path d="M195 214h10l4 140q4 16 66 22v8H125v-8q62-6 66-22z" fill="var(--l)"/>
-    </svg>
-    <h2><button><span class="paint">Black Tulip</span><span class="name">Wine</span></button></h2>
-    <p class="text">I make it at home.</p>
-  </section>
+  <div class="chip tulip"><span class="paint">Black Tulip</span></div>
 </main>
 
 <footer>The colors are from the 1970s British Leyland paint chart.</footer>
 
 <script>
 (function(){
-  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var chips=[].slice.call(document.querySelectorAll('section.chip'));
   function measure(){chips.forEach(function(c){c.style.setProperty('--h',c.querySelector('.text').offsetHeight+'px')})}
   function open(c){chips.forEach(function(x){var on=x===c;x.classList.toggle('open',on);x.querySelector('button').setAttribute('aria-expanded',on)});measure()}
   chips.forEach(function(c,i){
@@ -153,17 +133,6 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
   if(window.ResizeObserver){var ro=new ResizeObserver(measure);chips.forEach(function(c){ro.observe(c.querySelector('.text'))})}
   if(document.fonts)document.fonts.ready.then(measure);
 
-  var ns='http://www.w3.org/2000/svg',T=document.getElementById('ticks'),H=document.getElementById('h24');
-  for(var i=0;i<60;i++){var l=document.createElementNS(ns,'line'),q=i%5===0;
-    l.setAttribute('x1',200);l.setAttribute('x2',200);l.setAttribute('y1',18);l.setAttribute('y2',q?42:25);
-    l.setAttribute('stroke-width',q?6:1.5);l.setAttribute('transform','rotate('+i*6+' 200 200)');T.appendChild(l)}
-  for(i=2;i<=24;i+=2){var a=i*15*Math.PI/180,x=document.createElementNS(ns,'text');
-    x.setAttribute('x',200+134*Math.sin(a));x.setAttribute('y',205-134*Math.cos(a));x.textContent=i;H.appendChild(x)}
-  function hm(z){var p={};new Intl.DateTimeFormat('en-GB',{timeZone:z,hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(o){p[o.type]=+o.value});return p}
-  function set(id,d){document.getElementById(id).setAttribute('transform','rotate('+d+' 200 200)')}
-  function tick(){var t=hm('America/Chicago'),u=hm('Europe/London');
-    set('hr',(t.hour%12)*30+t.minute/2);set('mn',t.minute*6+t.second/10);set('sc',t.second*6);set('gmt',u.hour*15+u.minute/4)}
-  tick();setInterval(tick,1000);
 })();
 </script>
 </body>
