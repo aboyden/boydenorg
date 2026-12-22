@@ -150,6 +150,7 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
     c.addEventListener('transitionend',function(e){if(e.target===c)measure()});
   });
   open(chips[0]);addEventListener('resize',measure);
+  if(window.ResizeObserver){var ro=new ResizeObserver(measure);chips.forEach(function(c){ro.observe(c.querySelector('.text'))})}
   if(document.fonts)document.fonts.ready.then(measure);
 
   var ns='http://www.w3.org/2000/svg',T=document.getElementById('ticks'),H=document.getElementById('h24');
