@@ -34,6 +34,9 @@ header p{max-width:17rem;text-wrap:balance;font-size:clamp(1.0625rem,1.3vw,1.25r
 .chip svg{transition:opacity .4s}
 
 div.chip .paint{left:clamp(1rem,1.6vw,1.75rem)}
+.text a{display:block;width:fit-content;margin-top:.45rem;padding:.15rem 0;color:inherit;pointer-events:auto;text-underline-offset:.2em}
+.text a:hover{text-decoration-thickness:2px}
+.text a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 h2{font:inherit}
 .chip button{all:unset;box-sizing:border-box;position:absolute;inset:0;z-index:1;cursor:pointer;padding:1.25rem clamp(1rem,1.6vw,1.75rem);display:flex;flex-direction:column;justify-content:flex-end}
 .chip button:focus-visible{outline:3px solid var(--t,#fff);outline-offset:-9px}
@@ -49,7 +52,7 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
 @media (max-width:820px){
   .chart{flex-direction:column;min-height:0}
   .chip,.chip.open{flex:none;height:5.25rem;transition:height .55s cubic-bezier(.3,.8,.25,1)}
-  .chip.open{height:23rem}
+  .chip.open{height:25rem}
   .chip button{padding:1.25rem var(--edge)}
   .name{font-size:2rem}
   .text{left:var(--edge);bottom:1.3rem;width:auto;right:var(--edge);max-width:24rem}
@@ -95,7 +98,7 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
       <circle cx="200" cy="140" r="11" fill="var(--c)"/>
     </svg>
     <h2><button><span class="paint">Damask</span><span class="name">The 1973 MGB</span></button></h2>
-    <p class="text">The engine is on a stand, being rebuilt from the bare block: bored 40 thou over, with County pistons and a Crane cam.</p>
+    <p class="text">The engine is on a stand, being rebuilt from the bare block: bored 40 thou over, with County pistons and a Crane cam.<a href="cam-card.html">Cam spec card</a></p>
   </section>
 
   <section class="chip teal">
@@ -111,7 +114,14 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
     <p class="text">I’m a private pilot in Central Texas, now studying for the instrument rating.</p>
   </section>
 
-  <div class="chip green"><span class="paint">Green Mallard</span></div>
+  <section class="chip green">
+    <svg viewBox="0 0 400 400" aria-hidden="true">
+      <path fill-rule="evenodd" fill="var(--l)" d="M134 6h132q14 0 14 14v360q0 14-14 14H134q-14 0-14-14V20q0-14 14-14zM200 17a43 43 0 1 0 .01 0zM200 107a43 43 0 1 0 .01 0zM200 207a43 43 0 1 0 .01 0zM200 297a43 43 0 1 0 .01 0z"/>
+      <g fill="var(--c)"><circle cx="136" cy="22" r="7"/><circle cx="264" cy="22" r="7"/><circle cx="138" cy="105" r="8"/><circle cx="262" cy="105" r="8"/><circle cx="138" cy="200" r="8"/><circle cx="262" cy="200" r="8"/><circle cx="138" cy="295" r="8"/><circle cx="262" cy="295" r="8"/><circle cx="136" cy="378" r="7"/><circle cx="264" cy="378" r="7"/><rect x="129" y="52" width="9" height="26" rx="4.500"/><rect x="262" y="52" width="9" height="26" rx="4.500"/><rect x="129" y="322" width="9" height="26" rx="4.500"/><rect x="262" y="322" width="9" height="26" rx="4.500"/></g>
+    </svg>
+    <h2><button><span class="paint">Green Mallard</span><span class="name">Engine parts</span></button></h2>
+    <p class="text">Searchable parts lists for the MGB engine, with bolt sizes and links to Moss Motors.<a href="engine-internal.html">Internal engine parts</a><a href="engine-external.html">External engine parts</a></p>
+  </section>
 
   <div class="chip tulip"><span class="paint">Black Tulip</span></div>
 </main>
