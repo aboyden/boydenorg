@@ -68,9 +68,12 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
 @media(max-width:820px){.green.chip svg{height:10.5rem}}
 .photo{position:absolute;top:0;left:0;width:100%;height:calc(100% - 17rem);object-fit:cover;object-position:82% 88%;opacity:0;pointer-events:none;transition:opacity .4s}
 .open .photo{opacity:1;transition:opacity .5s .2s}
-.red.open svg{opacity:0}
-.red.open::after{content:"";position:absolute;inset:0 0 auto;height:4.5rem;background:linear-gradient(#0009,#0000);pointer-events:none}
-@media(max-width:820px){.chip.red.open{height:30.5rem}.photo{height:14rem}}
+.gold .photo{object-position:50% 90%}
+@media(min-width:821px){.gold .photo{height:calc(100% - 12.5rem)}}
+.red.open svg,.gold.open svg{opacity:0}
+.gold.open .paint{color:#fff}
+.red.open::after,.gold.open::after{content:"";position:absolute;inset:0 0 auto;height:4.5rem;background:linear-gradient(#0009,#0000);pointer-events:none}
+@media(max-width:820px){.chip.red.open{height:30.5rem}.chip.gold.open{height:26.5rem}.photo{height:14rem}}
 </style>
 </head>
 <body>
@@ -81,6 +84,7 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
 
 <main class="chart">
   <section class="chip gold open">
+    <img class="photo" src="mgb-1972.jpg" width="1700" height="956" alt="The Harvest Gold 1972 MGB parked outside the old Cele Community Center">
     <svg viewBox="0 0 400 400" aria-hidden="true">
       <circle cx="200" cy="200" r="178" fill="none" stroke="var(--d)" stroke-width="24"/>
       <circle cx="200" cy="200" r="184" fill="none" stroke="var(--l)" stroke-width="3"/>
