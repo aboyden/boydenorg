@@ -27,7 +27,7 @@ tr>:first-child{border-left:0}tr:first-child>*{border-top:0}
 thead th,.sec th{background:#000;color:#fff;border-color:#fff}
 tbody th{width:40%}
 .sec th{border-left:0}
-.notes{padding-top:.9rem;font-size:.9375rem}.notes p+p{margin-top:.5rem}.notes a{color:#000}
+.notes{padding-top:.9rem;font-size:.9375rem}.notes p+p{margin-top:.5rem}.notes a{color:#000}.notes h2{font:700 1.15rem/1.2 Cabin,sans-serif;margin-bottom:.5rem}.notes ul{padding-left:1.2rem}.notes>ul>li{margin-bottom:.7rem}.notes ul ul{margin-top:.2rem}.notes li li{margin-bottom:.25rem}
 @media(max-width:560px){.a,.b{grid-template-columns:1fr}.r>div{border-left:0;border-top:1px solid #000}.r>div:first-child{border-top:0}.v,td{font-size:1rem}th,td{padding:.35rem .4rem}}
 @media print{body{background:#fff;padding:0}.back{display:none}}
 </style></head><body><div class="wrap"><a class="back" href="./">Back to boyden.org</a></div>
@@ -39,20 +39,58 @@ tbody th{width:40%}
 <thead><tr><th scope="col">Specification</th><th scope="col">Intake</th><th scope="col">Exhaust</th></tr></thead>
 <tbody>
 <tr><th scope="row">Valve setting, hot</th><td>.014</td><td>.016</td></tr>
-<tr><th scope="row">Lift at cam</th><td>.280</td><td>.294*</td></tr>
+<tr><th scope="row">Lift at cam</th><td>.280</td><td>.294</td></tr>
 <tr><th scope="row">Lift at valve</th><td>.399</td><td>.419</td></tr>
-<tr><th scope="row">Rocker arm ratio, worked out from the lifts</th><td>1.425</td><td>1.425</td></tr>
+<tr><th scope="row">Rocker arm ratio</th><td colspan="2">1.426</td></tr>
 <tr><th scope="row">Lobe centerline</th><td>105° ATDC</td><td>115° BTDC</td></tr>
 <tr class="sec"><th colspan="3" scope="colgroup">Cam timing at .050 tappet lift (use these to degree the cam)</th></tr>
 <tr><th scope="row">Opens</th><td>6° BTDC</td><td>51° BBDC</td></tr>
 <tr><th scope="row">Closes</th><td>36° ABDC</td><td>1° ATDC</td></tr>
 <tr><th scope="row">Duration</th><td>222°</td><td>232°</td></tr>
 <tr class="sec"><th colspan="3" scope="colgroup">Cam timing at .016 tappet lift</th></tr>
-<tr><th scope="row">Opens</th><td>24° BTDC*</td><td>69° BBDC*</td></tr>
-<tr><th scope="row">Closes</th><td>56° ABDC*</td><td>21° ATDC*</td></tr>
+<tr><th scope="row">Opens</th><td>24° BTDC</td><td>69° BBDC</td></tr>
+<tr><th scope="row">Closes</th><td>56° ABDC</td><td>21° ATDC</td></tr>
 <tr><th scope="row">Advertised duration</th><td>260°</td><td>270°</td></tr>
+<tr class="sec"><th colspan="3" scope="colgroup">Spring requirements</th></tr>
+<tr><th scope="row">Crane part number</th><td colspan="2">99884 (dual)</td></tr>
+<tr><th scope="row">Load, valve closed</th><td colspan="2">90 lb @ 1.656</td></tr>
+<tr><th scope="row">Load, valve open</th><td colspan="2">172 lb @ 1.276</td></tr>
+<tr class="sec"><th colspan="3" scope="colgroup">Recommended range</th></tr>
+<tr><th scope="row">Valve float</th><td colspan="2">6000 RPM</td></tr>
+<tr><th scope="row">Cruise</th><td colspan="2">2600 to 3200 RPM</td></tr>
+<tr><th scope="row">Compression ratio</th><td colspan="2">9.0 to 10.75</td></tr>
 </tbody></table>
 </div>
-<div class="notes"><p>* From Crane’s card for the same grind in the MG T-series. Not confirmed for the MGB cam.</p>
-<p>This is my own copy, laid out like a Crane card. It isn’t an original Crane document. The other numbers come from Crane’s catalog, and the .050 timing comes from <a href="https://mossmotors.com/media/instructions/SPEC1_451-270.pdf">the T-series card</a> and <a href="https://www.mgexp.com/forum/mg-performance-forum.83/crane-cam-dimensions.4591618/">an MG Experience thread</a>. Check the grind number on your cam before using any of it.</p></div>
+<div class="notes">
+<h2>Notes</h2>
+<ul>
+<li><b>Installing and degreeing</b><ul>
+<li>Set the intake centerline at 105° ATDC. Crane’s card says the cam is ground 1° retarded and works best installed 5° advanced.</li>
+<li>With the sprocket dots lined up it should read about 111° ATDC, so it needs roughly 6° of advance at the crank. That’s worked out from the card, not measured. Check it with a degree wheel.</li>
+<li>One MGB owner also ended up at <a href="https://www.mgexp.com/forum/mgb-and-gt-forum.1/results-of-engine-timing-degreeing-the-cam.459884/">about 6°</a>.</li>
+<li><a href="https://mgaguru.com/mgtech/power/pp202.htm">MGA Guru</a> skips the chain one tooth and takes 3° back with an offset key. That comes to 6° at the cam, or 12° at the crank, which looks like twice what the card asks for.</li>
+</ul></li>
+<li><b>Lash</b><ul>
+<li>Set it hot, .014 intake and .016 exhaust. The two are different.</li>
+</ul></li>
+<li><b>Lifters</b><ul>
+<li>Fit new, good quality ones. <a href="http://www.mgbmga.com/tech/mgb20.htm">British Automotive</a> says anything softer than 60 Rockwell C will fail on this cam, and stopped installing it.</li>
+<li>An <a href="https://www.mgexp.com/forum/mga-forum.2/crane-camshaft.2104379/">MG Experience poster</a> calls it a very hard billet cam that eats stock-quality lifters, but had over 10,000 miles on his with no trouble.</li>
+</ul></li>
+<li><b>Springs</b><ul>
+<li>British Automotive warns that going over the 90 lb and 172 lb loads can wear lifters out quickly.</li>
+</ul></li>
+<li><b>Checks on a used cam</b><ul>
+<li>Measure lift on all eight lobes against .280 intake and .294 exhaust.</li>
+<li>Check valve to block clearance. MGA Guru wants at least .060 intake and .080 exhaust.</li>
+</ul></li>
+<li><b>How it drives</b><ul>
+<li>MGA Guru’s owner reports <a href="https://www.mgexp.com/forum/mga-forum.2/crane-camshaft.2104379/">95,000 miles</a> on this cam in his MGA: smooth idle at about 800 RPM, a little short of torque below 1500, and pulling hard from 3000.</li>
+</ul></li>
+<li><b>Buying one</b><ul>
+<li>It was also sold as Moss 222-270. <a href="https://mossmotors.com/222-270-fast-road-camshaft-by-comp">Moss now lists that number</a> as a Comp cam with the same .016 timing.</li>
+<li><a href="https://www.summitracing.com/parts/crn-342-0010">Summit</a> gives advertised duration as 280/294. Those look like the lobe lifts in the wrong field. Crane’s card says 260/270.</li>
+</ul></li>
+</ul>
+<p>This is my own copy, laid out like a Crane card. It isn’t an original Crane document. The numbers in the table come from <a href="https://mgaguru.com/mgtech/power/pics/crane_timing.gif">Crane’s timing card for the 342-0010</a>, as saved on MGA Guru. Lobe separation is from Crane’s catalog. Check the grind number on your cam before using any of it.</p></div>
 </main></body></html>
