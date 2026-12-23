@@ -14,7 +14,7 @@ button{min-height:44px;min-width:44px;padding:0 14px;border:1px solid var(--line
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .w{max-width:1240px;margin:auto;padding-inline:16px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
+</style><style>.back{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin-bottom:12px;border:1px solid currentColor;border-radius:4px;color:inherit;font-weight:600;text-decoration:none}.back:hover{text-decoration:underline}</style></head><body>
 <style>
 header{background:var(--gold);padding-block:18px}
 header .w{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between}
@@ -24,7 +24,7 @@ select,#find{height:44px;width:100%;border:1px solid var(--line);border-radius:4
 header label{flex:0 1 300px}
 @media(max-width:600px){header label{flex:1 1 100%}}
 </style>
-<header><div class="w"><div><h1>MGB engine parts finder</h1><p>Tap a number for the part and its Moss page.</p></div>
+<header><div class="w"><div><a class="back" href="./">Back to boyden.org</a><h1>MGB engine parts finder</h1><p>Tap a number for the part and its Moss page.</p></div>
 <label>Engine (go by the number stamped on the block)<select id="eng"><option value="all">All engines</option><option value="0">18G, 18GA (3 main, 1962-64)</option><option value="1">18GB (1965-67)</option><option value="2">18GD, 18GF (from 1968)</option><option value="3">18GG to 18GK</option><option value="4">18V, to 1971</option><option value="5">18V, 1972-74</option><option value="6">18V, 1975-80</option></select></label></div></header>
 <style>
 #view{overflow-x:auto;background:#fff;border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch}
