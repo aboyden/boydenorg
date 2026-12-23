@@ -27,7 +27,7 @@ tr>:first-child{border-left:0}tr:first-child>*{border-top:0}
 thead th,.sec th{background:#000;color:#fff;border-color:#fff}
 tbody th{width:40%}
 .sec th{border-left:0}
-.notes{padding-top:.9rem;font-size:.9375rem}.notes p+p{margin-top:.5rem}.notes a{color:#000}.notes h2{font:700 1.15rem/1.2 Cabin,sans-serif;margin-bottom:.5rem}.notes ul{padding-left:1.2rem}.notes>ul>li{margin-bottom:.7rem}.notes ul ul{margin-top:.2rem}.notes li li{margin-bottom:.25rem}
+.notes{padding-top:.9rem;font-size:.9375rem}.notes p+p{margin-top:.5rem}.notes a{color:#000}.dia{display:block;width:100%;max-width:30rem;margin:0 auto .5rem;font:400 15px Cabin,sans-serif}.cmp{border:2px solid #000}.cmp tbody th{width:34%}.notes>p+h2,.notes>ul+h2{margin-top:1.6rem}.notes p+ul{margin-top:.5rem}.notes table+p{margin-top:.5rem}.notes h2{font:700 1.15rem/1.2 Cabin,sans-serif;margin-bottom:.5rem}.notes ul{padding-left:1.2rem}.notes>ul>li{margin-bottom:.7rem}.notes ul ul{margin-top:.2rem}.notes li li{margin-bottom:.25rem}
 @media(max-width:560px){.a,.b{grid-template-columns:1fr}.r>div{border-left:0;border-top:1px solid #000}.r>div:first-child{border-top:0}.v,td{font-size:1rem}th,td{padding:.35rem .4rem}}
 @media print{body{background:#fff;padding:0}.back{display:none}}
 </style></head><body><div class="wrap"><a class="back" href="./">Back to boyden.org</a></div>
@@ -62,6 +62,17 @@ tbody th{width:40%}
 </tbody></table>
 </div>
 <div class="notes">
+<h2>Valve timing diagram</h2>
+<svg class="dia" viewBox="-6 0 432 420" role="img" aria-label="Valve timing diagram. Intake opens 6 degrees before top dead center and closes 36 after bottom. Exhaust opens 51 before bottom dead center and closes 1 after top."><circle cx="210" cy="210" r="150" fill="none" stroke="#000"/><path d="M210 50V370M50 210H370" stroke="#000" stroke-width=".75" stroke-dasharray="3 4"/><path d="M155.9 88.5A133 133 0 1 1 99.7 284.4" fill="none" stroke="#8f1a22" stroke-width="20" opacity="0.3"/><path d="M196.1 77.7A133 133 0 1 1 131.8 317.6" fill="none" stroke="#8f1a22" stroke-width="20"/><path d="M308.0 247.6A105 105 0 1 1 247.6 112.0" fill="none" stroke="#000" stroke-width="20" opacity="0.25"/><path d="M291.6 276.1A105 105 0 1 1 211.8 105.0" fill="none" stroke="#000" stroke-width="20"/><path d="M197.5 90.7L193.7 54.9" stroke="#000" stroke-width="1.5"/><path d="M139.5 307.1L118.3 336.2" stroke="#000" stroke-width="1.5"/><path d="M281.5 267.9L331.2 308.2" stroke="#000" stroke-width="1.5"/><path d="M211.6 118.0L212.7 54.0" stroke="#000" stroke-width="1.5"/><text x="210" y="16" text-anchor="middle" fill="#000" font-weight="700">TDC</text><text x="210" y="412" text-anchor="middle" fill="#000" font-weight="700">BDC</text><text x="188" y="42" text-anchor="end" fill="#8f1a22">Intake opens 6°</text><text x="222" y="42" text-anchor="start" fill="#000">Exhaust closes 1°</text><text x="104" y="358" text-anchor="end" fill="#8f1a22">Intake</text><text x="104" y="375" text-anchor="end" fill="#8f1a22">closes 36°</text><text x="334" y="322" text-anchor="start" fill="#000">Exhaust</text><text x="334" y="339" text-anchor="start" fill="#000">opens 51°</text><rect x="138" y="180" width="144" height="60" fill="#fff"/><text x="210" y="204" text-anchor="middle" fill="#8f1a22" font-weight="700">Intake, outer ring</text><text x="210" y="228" text-anchor="middle" fill="#000" font-weight="700">Exhaust, inner ring</text></svg>
+<p>Crank degrees, turning clockwise. The solid bands are timing at .050 tappet lift. The pale ends show the extra at .016. Both valves are open together for 7° at .050 lift, or 45° at .016.</p>
+<h2>Stock MGB cam vs this one</h2>
+<table class="cmp"><thead><tr><th scope="col">At the cam</th><th scope="col">Stock</th><th scope="col">Crane intake</th><th scope="col">Crane exhaust</th></tr></thead><tbody>
+<tr><th scope="row">Duration at .050</th><td>214°</td><td>222°</td><td>232°</td></tr>
+<tr><th scope="row">Lobe lift</th><td>.264</td><td>.280</td><td>.294</td></tr>
+<tr><th scope="row">Lift over stock</th><td>0</td><td>+6%</td><td>+11%</td></tr>
+<tr><th scope="row">Lobe separation</th><td>107.5°</td><td colspan="2">110°</td></tr>
+</tbody></table>
+<p>Stock figures are from <a href="http://www.mgbmga.com/tech/mgb20.htm">British Automotive</a>. The stock cam uses the same profile for intake and exhaust.</p>
 <h2>Notes</h2>
 <ul>
 <li><b>Installing and degreeing</b><ul>
@@ -92,5 +103,19 @@ tbody th{width:40%}
 <li><a href="https://www.summitracing.com/parts/crn-342-0010">Summit</a> gives advertised duration as 280/294. Those look like the lobe lifts in the wrong field. Crane’s card says 260/270.</li>
 </ul></li>
 </ul>
-<p>This is my own copy, laid out like a Crane card. It isn’t an original Crane document. The numbers in the table come from <a href="https://mgaguru.com/mgtech/power/pics/crane_timing.gif">Crane’s timing card for the 342-0010</a>, as saved on MGA Guru. Lobe separation is from Crane’s catalog. Check the grind number on your cam before using any of it.</p></div>
+<h2>Reading the grind number</h2>
+<p>The stamping on the cam read 2221280-2-10 when the engine came apart. That turned out to be Crane’s F-222/280-2-10.</p>
+<ul>
+<li><b>222</b> is the intake duration in degrees at .050 lift.</li>
+<li><b>280</b> is the intake lobe lift in thousandths of an inch.</li>
+<li><b>10</b> looks like the 110° lobe separation. That’s a guess.</li>
+<li><b>F</b> and <b>2</b> I haven’t confirmed.</li>
+</ul>
+<h2>Fun numbers</h2>
+<ul>
+<li>With the .040 overbore the engine is about 1845 cc, up from 1798.</li>
+<li>At 5200 RPM each valve opens about 43 times a second, and the pistons average about 3000 feet a minute.</li>
+<li>Over 95,000 miles each valve opens roughly 140 million times, figuring 3000 RPM at 60 mph.</li>
+</ul>
+<p>This is my own copy, laid out like a Crane card. It isn’t an original Crane document. The numbers in the main table and the diagram come from <a href="https://mgaguru.com/mgtech/power/pics/crane_timing.gif">Crane’s timing card for the 342-0010</a>, as saved on MGA Guru. Lobe separation is from Crane’s catalog. Check the grind number on your cam before using any of it.</p></div>
 </main></body></html>
