@@ -66,6 +66,11 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .green.chip svg{height:calc(100% - 15.5rem)}
 @media(max-width:820px){.green.chip svg{height:10.5rem}}
+.photo{position:absolute;top:0;left:0;width:100%;height:calc(100% - 17rem);object-fit:cover;object-position:82% 88%;opacity:0;pointer-events:none;transition:opacity .4s}
+.open .photo{opacity:1;transition:opacity .5s .2s}
+.red.open svg{opacity:0}
+.red.open::after{content:"";position:absolute;inset:0 0 auto;height:4.5rem;background:linear-gradient(#0009,#0000);pointer-events:none}
+@media(max-width:820px){.chip.red.open{height:30.5rem}.photo{height:14rem}}
 </style>
 </head>
 <body>
@@ -92,6 +97,7 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
   </section>
 
   <section class="chip red">
+    <img class="photo" src="mgb-1973.jpg" width="1700" height="956" alt="The red 1973 MGB parked outside Terry Black’s Barbecue">
     <svg viewBox="0 0 400 400" aria-hidden="true">
       <path d="M174 180h52l16 142h-84z" fill="var(--d)"/>
       <path d="M190 205h20l9 100h-38z" fill="var(--c)"/>
