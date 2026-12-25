@@ -1,103 +1,54 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Andrew Boyden</title>
-<meta name="description" content="Andrew Boyden's handbook for old British cars and small airplanes.">
-<meta name="theme-color" content="#1d2947">
+<meta name="description" content="Andrew Boyden's home page: old British cars and small airplanes.">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 5 5'%3E%3Cpath fill='%23dc9a26' d='M0 0h1v5H0z'/%3E%3Cpath fill='%238f1a22' d='M1 0h1v5H1z'/%3E%3Cpath fill='%23a2541d' d='M2 0h1v5H2z'/%3E%3Cpath fill='%231d2947' d='M3 0h1v5H3z'/%3E%3Cpath fill='%23c9924f' d='M4 0h1v5H4z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="handbook.css">
+<link rel="stylesheet" href="site.css">
 <style>
-*{box-sizing:border-box;margin:0}
-:root{--ink:#1d2947;--paper:#f1ecdc;--gold:#dc9a26;--red:#8f1a22;--br:#a2541d;--sand:#c9924f;--e:clamp(1.25rem,5vw,5rem)}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:400 1.0625rem/1.55 Cabin,"Gill Sans",sans-serif;color:var(--ink);background:var(--paper)}
-h1,h2,h3{font-family:Rosario,"Gill Sans",sans-serif;font-weight:350;line-height:1}
-a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-svg{display:block;width:100%;height:auto}svg text{font-family:Cabin,sans-serif}
-.cover{background:var(--ink);color:#f3ecd6;min-height:100svh;padding:clamp(1.75rem,5vh,3.5rem) var(--e);display:grid;grid-template-columns:1.15fr 1fr;gap:2rem 4rem}
-.cover>div{display:flex;flex-direction:column;justify-content:space-between;gap:2.5rem}
-h1{font-size:clamp(3.6rem,10vw,10rem);line-height:.86;letter-spacing:-.02em;margin-left:-.04em}
-.sub{font-size:clamp(1.2rem,1.7vw,1.6rem);line-height:1.35;margin-top:1.5rem;max-width:20em}
-.key{list-style:none;padding:0;columns:2;max-width:25rem;font-size:.9375rem}.key b{display:inline-block;width:1.5em;font-weight:400;color:var(--gold)}
-.plate{height:calc(100svh - 7rem);min-height:34rem;max-height:62rem;justify-self:center}
-.ln{fill:none;stroke:#f3ecd6;stroke-width:1.7;stroke-linejoin:round}.f,.bg{fill:var(--ink)}.bg{stroke:none}.ax{stroke:#f3ecd6;opacity:.5;stroke-width:1;stroke-dasharray:16 5 3 5;fill:none}
-.ld{stroke:var(--gold);stroke-width:1.2}.dot,.ca text{fill:var(--gold)}.ca text{font-size:25px}
-.contents{padding:clamp(3.5rem,10vh,7rem) var(--e)}.in{max-width:74rem;margin:auto}
-.contents h2{font-size:clamp(2rem,3.5vw,3rem);margin-bottom:1.75rem}
-.contents a.r{display:flex;align-items:baseline;gap:.7rem;text-decoration:none;font:350 clamp(1.5rem,3vw,2.5rem)/1.2 Rosario,sans-serif;padding:.5rem 0}
-.r span{width:1.6em;flex:none}.r i{flex:1;border-bottom:2px dotted;opacity:.55;min-width:1.5rem}.r:hover i{opacity:1;border-bottom-style:solid}
-.contents ul{list-style:none;padding:0 0 .6rem calc(clamp(1.5rem,3vw,2.5rem)*1.6 + .7rem)}.contents li{padding:.1rem 0}
-.sec{border-top:.6rem solid var(--c);padding:1rem var(--e) clamp(4rem,11vh,8rem)}
-.run{display:flex;justify-content:space-between;font-size:.9375rem;border-bottom:1px solid;padding-bottom:.6rem;margin-bottom:clamp(2rem,6vh,4rem)}
-.head{display:flex;gap:clamp(1rem,3vw,2.5rem);align-items:flex-end;margin-bottom:clamp(1.75rem,4vh,3rem)}
-.head b{font:350 clamp(6rem,15vw,13rem)/.72 Rosario,sans-serif;color:var(--c)}.head h2{font-size:clamp(2.2rem,5.5vw,4.75rem);letter-spacing:-.01em}
-figure img{display:block;width:100%;height:auto;border:.6rem solid #fbf9f1;box-shadow:0 0 0 1px #1d294733}
-figcaption{font-size:.9375rem;padding-top:.6rem}
-.g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,4vw,4rem);margin-top:clamp(2rem,5vh,3.25rem)}
-h3{font-size:1.65rem;margin-bottom:.9rem}
-.n{display:grid;grid-template-columns:3rem 1fr;margin-bottom:1rem;max-width:36rem}
-table{width:100%;border-collapse:collapse;border-top:2px solid}th,td{text-align:left;font-weight:400;padding:.45rem 0;border-bottom:1px solid #1d294755;vertical-align:top}td{text-align:right;padding-left:1rem}
-.three{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1rem}.three img{aspect-ratio:4/3;object-fit:cover}
-.idx{display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(1.5rem,3vw,3rem)}.idx a{text-decoration:none;border-top:2px solid;padding:1rem 0 1.5rem}.idx strong{display:block;font:350 1.75rem/1.1 Rosario,sans-serif;margin-bottom:.5rem}.idx a:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}
-.tabs{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:5;display:grid;gap:.35rem;justify-items:end}
-.tabs a{display:grid;place-items:center;width:2.5rem;height:3.6rem;background:var(--c);color:var(--t,#fff);text-decoration:none;font:350 1.35rem/1 Rosario,sans-serif;border-radius:.45rem 0 0 .45rem;transition:width .3s;box-shadow:0 0 0 1px #f3ecd655}.tabs a.on,.tabs a:hover{width:3.5rem}
-#a,.ta{--c:var(--gold);--t:#000}#b,.tb{--c:var(--red)}#c,.tc{--c:var(--ink)}#d,.td{--c:var(--br)}
-footer{padding:1.5rem var(--e);border-top:1px solid;font-size:.9375rem}
-@media(min-width:801px){.cover,.contents,.sec,footer{padding-right:max(var(--e),5rem)}}
-@media(max-width:800px){
-.cover{grid-template-columns:1fr;min-height:0}.plate{height:auto;min-height:0;max-width:25rem;order:2}.cover .key{order:3}.cover>div{display:contents}
-.g{grid-template-columns:1fr}.idx{grid-template-columns:1fr}.three{grid-template-columns:1fr 1fr}.three figure:first-child{grid-column:1/-1}
-.tabs{top:auto;bottom:0;left:0;transform:none;grid-template-columns:repeat(4,1fr);gap:0;justify-items:stretch;align-items:end}.tabs a,.tabs a.on,.tabs a:hover{width:auto;height:2.75rem;border-radius:0}.tabs a.on{height:3.4rem}
-footer{padding-bottom:5rem}}
+*{box-sizing:border-box;margin:0}:root{--ink:#1d2947;--gold:#dc9a26;--red:#8f1a22;--br:#a2541d;--sand:#c9924f;--e:clamp(1.25rem,4.5vw,4.5rem);--gap:clamp(4.5rem,13vh,9rem)}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{font:400 1.125rem/1.55 Cabin,"Gill Sans",sans-serif;color:#000;background:#fff}
+h1,h2,.big{font-family:Rosario,"Gill Sans",sans-serif;font-weight:350;line-height:1;letter-spacing:-.015em;text-wrap:balance}
+img,svg{display:block;width:100%;height:auto}svg text{font-family:Cabin,sans-serif}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.pic{display:block;overflow:hidden}.pic img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}a.pic:hover img{transform:scale(1.025)}
+.mast{padding:clamp(1.25rem,3.5vh,2.25rem) var(--e) clamp(1.25rem,3vh,2rem);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:.75rem 3rem}
+h1{font-size:clamp(2.6rem,6vw,5.75rem);line-height:.9;letter-spacing:-.02em}
+.mast nav{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem}.mast nav a{text-decoration:none;padding:.35rem 0;border-bottom:4px solid var(--c)}.mast nav a:hover{border-bottom-width:7px;margin-bottom:-3px}
+.lead img{height:min(78svh,56vw);object-fit:cover;object-position:60% 82%}
+.leadt{display:grid;grid-template-columns:7fr 4fr;gap:1.5rem 6vw;padding:clamp(1.75rem,4.5vh,3rem) var(--e) 0;align-items:start}
+.leadt h2{font-size:clamp(2.4rem,6.2vw,6rem);line-height:.98}.leadt h2 a{text-decoration:none}.leadt h2 a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.1em}
+.leadt p{font-size:clamp(1.15rem,1.5vw,1.4rem);line-height:1.5;padding-top:.5rem}.leadt p+p{font-size:1.125rem}
+.strip{display:grid;grid-template-columns:5fr 3fr 3fr;gap:clamp(.75rem,1.6vw,1.5rem);padding:clamp(2.5rem,7vh,4.5rem) var(--e) 0;align-items:end}
+figcaption{font-size:1rem;padding-top:.6rem;line-height:1.4}
+.row{display:grid;grid-template-columns:repeat(12,1fr);margin-top:var(--gap)}
+.gold{grid-column:1/9}.gold .t{padding:1.75rem 0 0 var(--e);max-width:40rem}
+.t h2,.fly h2{font-size:clamp(2.1rem,4vw,3.75rem);margin-bottom:.9rem}
+.cam{grid-column:9/13;margin:clamp(4rem,14vh,9rem) var(--e) 0 clamp(1.5rem,3.5vw,3.5rem);background:var(--red);color:#fff;text-decoration:none;display:flex;flex-direction:column;padding:clamp(1.25rem,2vw,2rem);align-self:start;--red2:#fff}
+.cam h2{font-size:clamp(1.9rem,2.8vw,2.6rem);margin-bottom:.6rem}.cam svg{margin:1.25rem 0 .5rem;font-size:15px}.cam:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}
+.eng{margin-top:var(--gap);background:var(--ink);color:#fff;display:grid;grid-template-columns:5fr 7fr}
+.eng .pic img{height:100%;min-height:36rem;object-fit:cover;object-position:50% 45%}
+.eng>div{padding:clamp(2rem,8vh,6rem) var(--e) clamp(2rem,8vh,6rem) clamp(1.5rem,5vw,5rem);align-self:center}.eng h2{font-size:clamp(2.1rem,4vw,3.75rem);margin-bottom:1rem}.eng p{max-width:32rem}
+.eng ul{list-style:none;padding:0;margin-top:2.25rem}.eng li a{display:block;padding:1rem 0;text-decoration:none;font:350 clamp(1.5rem,2.5vw,2.25rem)/1.1 Rosario,sans-serif;border-top:1px solid #ffffff59}.eng li a:hover{color:#efb956}
+.fly{display:grid;grid-template-columns:1fr 1fr;gap:3rem 6vw;padding:var(--gap) var(--e);align-items:center}.fly .p{font-size:clamp(1.25rem,1.9vw,1.75rem);line-height:1.4;max-width:24em}
+.fly svg{background:var(--br);color:#fff;padding:8%}
+footer{padding:1.5rem var(--e) 2rem;font-size:1rem}.bars{display:grid;grid-template-columns:repeat(5,1fr);height:1.1rem}
+@media(max-width:800px){.lead img{height:62vw;object-position:85% 90%}.leadt,.fly,.eng{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.strip figure:first-child{grid-column:1/-1}.row{display:block}.gold .t{padding-right:var(--e)}.cam{margin:3.5rem var(--e) 0}.eng .pic img{min-height:0;height:100vw}.fly{gap:2rem}.mast nav{gap:.25rem 1.1rem;font-size:1rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
-<header class="cover"><div><div><h1>Andrew<br>Boyden</h1><p class="sub">A handbook for old British cars and small airplanes.</p></div>
-<ol class="key"><li><b>1</b>Valve</li><li><b>2</b>Valve spring</li><li><b>3</b>Piston</li><li><b>4</b>Piston rings</li><li><b>5</b>Gudgeon pin</li><li><b>6</b>Connecting rod</li><li><b>7</b>Bearing shells</li><li><b>8</b>Big end cap</li></ol></div><svg class="plate" viewBox="70 20 520 900" role="img" aria-label="Exploded line drawing of a valve, spring, piston, rings, pin, connecting rod, bearing shells and cap">
-<path class="ax" d="M300 22V905M330 398H548"/>
-<g class="ln">
-<path class="f" d="M272 46h56l-6 14h-44z"/><path d="M264 66C264 79 336 83 336 71"/><path d="M336 71C336 63 264 70 264 81" opacity=".45"/><path d="M264 81C264 94 336 98 336 86"/><path d="M336 86C336 78 264 85 264 96" opacity=".45"/><path d="M264 96C264 109 336 113 336 101"/><path d="M336 101C336 93 264 100 264 111" opacity=".45"/><path d="M264 111C264 124 336 128 336 116"/><path d="M336 116C336 108 264 115 264 126" opacity=".45"/><path d="M264 126C264 139 336 143 336 131"/><path d="M336 131C336 123 264 130 264 141" opacity=".45"/><path d="M264 141C264 154 336 158 336 146"/><path d="M336 146C336 138 264 145 264 156" opacity=".45"/>
-<path class="f" d="M293 60V200C292 222 262 230 238 236V244H362V236C338 230 308 222 307 200V60z"/><path d="M238 236H362"/>
-<path class="f" d="M190 292V452Q214 470 236 456Q300 424 364 456Q386 470 410 452V292A110 17 0 0 0 190 292z"/><ellipse class="f" cx="300" cy="292" rx="110" ry="17"/>
-<path d="M190 312A110 17 0 0 0 410 312M190 321A110 17 0 0 0 410 321M190 333A110 17 0 0 0 410 333M190 342A110 17 0 0 0 410 342M190 356A110 17 0 0 0 410 356M190 370A110 17 0 0 0 410 370"/>
-<path stroke-dasharray="3 5" d="M190 363A110 17 0 0 0 410 363"/>
-<circle class="f" cx="300" cy="412" r="22"/><circle cx="300" cy="412" r="16"/>
-<path class="f" d="M452 376H532A8 22 0 0 1 532 420H452z"/><ellipse class="f" cx="452" cy="398" rx="8" ry="22"/><ellipse cx="452" cy="398" rx="4.500" ry="13"/>
-<path class="f" d="M281 540L262 700Q256 726 222 734V770H378V734Q344 726 338 700L319 540z"/><path d="M290 556L276 704M310 556L324 704M276 704Q300 690 324 704"/>
-<circle class="f" cx="300" cy="520" r="35"/><circle cx="300" cy="520" r="22"/>
-<path class="bg" d="M246 771A54 54 0 0 1 354 771z"/><path d="M246 770A54 54 0 0 1 354 770"/>
-<path d="M252 786A48 48 0 0 1 348 786H340A40 40 0 0 0 260 786z" class="f"/>
-<path d="M252 800A48 48 0 0 0 348 800H340A40 40 0 0 1 260 800z" class="f"/>
-<path class="f" d="M222 818H246A54 54 0 0 0 354 818H378V846Q352 852 340 872Q300 900 260 872Q248 852 222 846z"/>
-<path d="M234 734V770M366 734V770" stroke-dasharray="5 4"/><path class="f" d="M229 850V888H239V850M361 850V888H371V850M225 888H243V900H225zM357 888H375V900H357z"/>
-</g>
-<g class="ca"><path class="ld" d="M300 205L440 190"/><circle class="dot" cx="300" cy="205" r="3"/><text x="449" y="198" text-anchor="start">1</text><path class="ld" d="M264 104L170 92"/><circle class="dot" cx="264" cy="104" r="3"/><text x="161" y="100" text-anchor="end">2</text><path class="ld" d="M200 430L120 452"/><circle class="dot" cx="200" cy="430" r="3"/><text x="111" y="460" text-anchor="end">3</text><path class="ld" d="M192 336L120 322"/><circle class="dot" cx="192" cy="336" r="3"/><text x="111" y="330" text-anchor="end">4</text><path class="ld" d="M510 410L548 470"/><circle class="dot" cx="510" cy="410" r="3"/><text x="557" y="478" text-anchor="start">5</text><path class="ld" d="M330 640L440 622"/><circle class="dot" cx="330" cy="640" r="3"/><text x="449" y="630" text-anchor="start">6</text><path class="ld" d="M344 790L460 764"/><circle class="dot" cx="344" cy="790" r="3"/><text x="469" y="772" text-anchor="start">7</text><path class="ld" d="M350 862L460 872"/><circle class="dot" cx="350" cy="862" r="3"/><text x="469" y="880" text-anchor="start">8</text></g></svg></header>
-<nav class="tabs" aria-label="Sections"><a class="ta" href="#a" aria-label="Section A, the 1972 MGB">A</a><a class="tb" href="#b" aria-label="Section B, the 1973 MGB">B</a><a class="tc" href="#c" aria-label="Section C, engine parts">C</a><a class="td" href="#d" aria-label="Section D, flying">D</a></nav>
-<nav class="contents" aria-label="Contents"><div class="in"><h2>Contents</h2>
-<a class="r" href="#a"><span>A</span>The 1972 MGB<i></i></a>
-<a class="r" href="#b"><span>B</span>The 1973 MGB<i></i></a><ul><li><a href="cam-card.html">Cam spec card</a></li><li><a href="teardown.html">Why we had to tear it down - 3qt oil in 120 miles</a></li></ul>
-<a class="r" href="#c"><span>C</span>Engine parts<i></i></a><ul><li><a href="engine-internal.html">Internal engine parts</a></li><li><a href="engine-external.html">External engine parts</a></li><li><a href="engine-head.html">Cylinder head parts</a></li></ul>
-<a class="r" href="#d"><span>D</span>Flying<i></i></a></div></nav>
+<header class="mast"><h1>Andrew Boyden</h1><nav aria-label="Sections"><a style="--c:var(--red)" href="#red">1973 MGB</a><a style="--c:var(--gold)" href="#gold">1972 MGB</a><a style="--c:var(--ink)" href="#engine">Engine parts</a><a style="--c:var(--br)" href="#fly">Flying</a></nav></header>
 <main>
-<section class="sec" id="a"><div class="in"><p class="run"><span>Andrew Boyden</span><span>Section A</span></p><div class="head"><b aria-hidden="true">A</b><h2>The 1972 MGB</h2></div>
-<figure><img src="mgb-1972.jpg" width="1700" height="956" alt="The Harvest Gold 1972 MGB outside the old Cele Community Center"><figcaption>Fig. A1. Outside the old store in Cele, Texas.</figcaption></figure>
-<div class="g"><div><p class="n"><span>A.1</span><span>A roadster with its stock engine.</span></p><p class="n"><span>A.2</span><span>It came from Quebec, and we towed it home to Texas behind a Chevy Blazer in 2026.</span></p></div>
-<div><h3>General data</h3><table><tr><th>Paint<td>Harvest Gold<tr><th>Engine<td>Stock<tr><th>Came from<td>Quebec<tr><th>In Texas since<td>2026</table></div></div></div></section>
-<section class="sec" id="b"><div class="in"><p class="run"><span>Andrew Boyden</span><span>Section B</span></p><div class="head"><b aria-hidden="true">B</b><h2>The 1973 MGB</h2></div>
-<figure><img src="mgb-1973.jpg" width="1700" height="956" loading="lazy" alt="The red 1973 MGB outside Terry Black’s Barbecue"><figcaption>Fig. B1. Outside Terry Black’s Barbecue.</figcaption></figure>
-<div class="g"><div><p class="n"><span>B.1</span><span>The engine is on a stand, being rebuilt from the bare block: bored 40 thou over, with County pistons and a Crane cam.</span></p>
-<h3 style="margin-top:2rem">General data</h3><table><tr><th>Engine<td>1800 cc, 18V<tr><th>Bore<td>.040 over<tr><th>Size after boring<td>About 1845 cc<tr><th>Pistons<td>County<tr><th>Camshaft<td>Crane 342-0010<tr><th>Valve setting, hot<td>.014 intake<br>.016 exhaust<tr><th>Working range<td>1800 to 5200 rpm</table><p style="margin-top:1rem"><a href="cam-card.html">Full cam spec card</a></p></div>
-<figure><svg viewBox="-10 -4 420 404" role="img" aria-label="Valve timing diagram. Intake opens 6 degrees before top dead center and closes 36 after bottom. Exhaust opens 51 before bottom and closes 1 after top.">
+<article id="red"><a class="pic lead" href="teardown.html" tabindex="-1" aria-hidden="true"><img src="mgb-1973.jpg" width="1700" height="956" alt=""></a>
+<div class="leadt"><h2><a href="teardown.html">Why we had to tear it down - 3qt oil in 120 miles</a></h2><div><p>The 1973 MGB’s engine is on a stand, being rebuilt from the bare block: bored 40 thou over, with County pistons and a Crane cam.</p><p style="margin-top:1rem"><a href="teardown.html">See all the teardown photos</a></p></div></div>
+<div class="strip"><figure><img src="teardown/03.jpg" width="1600" height="1200" loading="lazy" alt="Carbon around the top of a bore"><figcaption>Carbon around the top of a bore, close up.</figcaption></figure><figure><img src="teardown/valve-cylinder-4.jpg" width="1200" height="1600" loading="lazy" alt="A valve caked in carbon"><figcaption>A valve from cylinder 4, caked in carbon.</figcaption></figure><figure><img src="teardown/01.jpg" width="1200" height="1600" loading="lazy" alt="Rockers off, head still in the car"><figcaption>Rockers off, with the head still in the car.</figcaption></figure></div></article>
+<div class="row"><article class="gold" id="gold"><div class="pic"><img src="mgb-1972.jpg" width="1700" height="956" loading="lazy" alt="The Harvest Gold 1972 MGB outside the old store in Cele, Texas"></div><div class="t"><h2>The 1972 MGB</h2><p>A roadster with its stock engine. It came from Quebec, and we towed it home to Texas behind a Chevy Blazer in 2026.</p></div></article>
+<a class="cam" href="cam-card.html"><h2>Cam spec card</h2><span>The Crane 342-0010 going into the 1973 car, with timing, lift and lash.</span><svg viewBox="-10 -4 420 404" role="img" aria-label="Valve timing diagram. Intake opens 6 degrees before top dead center and closes 36 after bottom. Exhaust opens 51 before bottom and closes 1 after top.">
 <g fill="none" stroke="currentColor"><circle cx="200" cy="200" r="150" stroke-width="1"/><path d="M200 34V366M34 200H366" stroke-width=".8" stroke-dasharray="14 4 2 4"/>
-<path d="M186.6 72.7A128 128 0 1 1 124.8 303.6" stroke="var(--red)" stroke-width="15"/><path d="M276.2 261.7A98 98 0 1 1 201.7 102.0" stroke-width="15"/>
+<path d="M186.6 72.7A128 128 0 1 1 124.8 303.6" stroke="#efb956" stroke-width="15"/><path d="M276.2 261.7A98 98 0 1 1 201.7 102.0" stroke-width="15"/>
 <path d="M190.6 110.5L183.1 38.9M147.1 272.8L104.8 331.1M258.3 247.2L325.9 301.9M201.3 125.0L202.8 38.0" stroke-width="1.2"/></g>
 <g fill="currentColor" font-size="15"><text x="200" y="24" text-anchor="middle">Top</text><text x="200" y="386" text-anchor="middle">Bottom</text>
 <text x="176" y="44" text-anchor="end">Intake opens 6°</text><text x="212" y="44">Exhaust closes 1°</text>
-<text x="96" y="350" text-anchor="end">Intake</text><text x="96" y="367" text-anchor="end">closes 36°</text><text x="332" y="318">Exhaust</text><text x="332" y="335">opens 51°</text></g></svg><figcaption>Fig. B2. When the valves open and close, in crank degrees at .050 tappet lift. Intake is red, exhaust is blue.</figcaption></figure></div>
-<div style="margin-top:clamp(2.5rem,7vh,4.500rem)"><h3><a href="teardown.html">Why we had to tear it down - 3qt oil in 120 miles</a></h3>
-<div class="three"><figure><img src="teardown/02.jpg" width="1200" height="1600" loading="lazy" alt="Looking down the bores with the head off"><figcaption>Fig. B3. Head off, looking down the bores.</figcaption></figure><figure><img src="teardown/05.jpg" width="1200" height="1600" loading="lazy" alt="Underside of the cylinder head"><figcaption>Fig. B4. The underside of the head.</figcaption></figure><figure><img src="teardown/valve-cylinder-4.jpg" width="1200" height="1600" loading="lazy" alt="A valve caked in carbon"><figcaption>Fig. B5. A valve from cylinder 4.</figcaption></figure></div></div></div></section>
-<section class="sec" id="c"><div class="in"><p class="run"><span>Andrew Boyden</span><span>Section C</span></p><div class="head"><b aria-hidden="true">C</b><h2>Engine parts</h2></div>
-<p class="n"><span>C.1</span><span>Searchable parts lists for the MGB engine, with bolt sizes and links to Moss Motors.</span></p>
-<div class="idx" style="margin-top:2.5rem"><a href="engine-internal.html"><strong>Internal engine parts</strong>Block, crank, pistons and cam.</a><a href="engine-external.html"><strong>External engine parts</strong>The parts that bolt to the outside.</a><a href="engine-head.html"><strong>Cylinder head parts</strong>Valves, springs, rockers and gaskets.</a></div></div></section>
-<section class="sec" id="d"><div class="in"><p class="run"><span>Andrew Boyden</span><span>Section D</span></p><div class="head"><b aria-hidden="true">D</b><h2>Flying</h2></div>
-<div class="g"><div><p class="n"><span>D.1</span><span>I’m a private pilot in Central Texas, now studying for the instrument rating.</span></p></div><figure><svg viewBox="0 0 400 300" role="img" aria-label="Line drawing of a runway from final approach"><g fill="none" stroke="currentColor" stroke-width="1.500"><path d="M10 96H390"/><path d="M183 96H217L352 290H48z"/><path d="M176 96H224L372 290M176 96L28 290" stroke-width=".8"/></g>
-<g fill="currentColor"><path d="M199 104h2l.4 10h-2.800zM198.500 122h3l.6 15h-4.200zM197.500 148h5l1 22h-7zM78 276 101 246h13l-20 30zM112 276l18-30h13l-15 30zM146 276l13-30h13l-10 30zM254 276l-13-30h-13l10 30zM288 276l-18-30h-13l15 30zM322 276l-23-30h-13l20 30z"/><text x="200" y="0" transform="translate(0 226) scale(1 .8)" font-size="44" font-weight="700" text-anchor="middle">13</text></g></svg><figcaption>Fig. D1. Runway 13 on final.</figcaption></figure></div></div></section>
-</main><footer>The colors are from the 1970s British Leyland paint chart.</footer>
-<script>var T=[].slice.call(document.querySelectorAll('.tabs a')),S=T.map(function(t){return document.querySelector(t.getAttribute('href'))});
-function u(){var k=-1;S.forEach(function(s,i){if(s.getBoundingClientRect().top<innerHeight*.45)k=i});T.forEach(function(t,i){t.classList.toggle('on',i===k)})}addEventListener('scroll',u,{passive:true});u()</script></body></html>
+<text x="96" y="350" text-anchor="end">Intake</text><text x="96" y="367" text-anchor="end">closes 36°</text><text x="332" y="318">Exhaust</text><text x="332" y="335">opens 51°</text></g></svg><span style="font-size:1rem">Intake is gold, exhaust is white.</span></a></div>
+<section class="eng" id="engine"><div class="pic" style="padding:0;align-self:stretch"><img src="teardown/07.jpg" width="1200" height="1600" loading="lazy" alt="The engine coming out of the car"></div><div><h2>Engine parts</h2><p>Searchable parts lists for the MGB engine, with bolt sizes and links to Moss Motors.</p><ul><li><a href="engine-internal.html">Internal engine parts</a></li><li><a href="engine-external.html">External engine parts</a></li><li><a href="engine-head.html">Cylinder head parts</a></li></ul></div></section>
+<section class="fly" id="fly"><div><h2>Flying</h2><p class="p">I’m a private pilot in Central Texas, now studying for the instrument rating.</p></div><svg viewBox="0 0 400 300" role="img" aria-label="Line drawing of a runway from final approach"><g fill="none" stroke="currentColor" stroke-width="1.500"><path d="M10 96H390"/><path d="M183 96H217L352 290H48z"/><path d="M176 96H224L372 290M176 96L28 290" stroke-width=".8"/></g>
+<g fill="currentColor"><path d="M199 104h2l.4 10h-2.800zM198.500 122h3l.6 15h-4.200zM197.500 148h5l1 22h-7zM78 276 101 246h13l-20 30zM112 276l18-30h13l-15 30zM146 276l13-30h13l-10 30zM254 276l-13-30h-13l10 30zM288 276l-18-30h-13l15 30zM322 276l-23-30h-13l20 30z"/><text x="200" y="0" transform="translate(0 226) scale(1 .8)" font-size="44" font-weight="700" text-anchor="middle">13</text></g></svg></section>
+</main><div class="bars" aria-hidden="true"><i style="background:var(--gold)"></i><i style="background:var(--red)"></i><i style="background:var(--br)"></i><i style="background:var(--ink)"></i><i style="background:var(--sand)"></i></div>
+<footer>The colors are from the 1970s British Leyland paint chart.</footer></body></html>
