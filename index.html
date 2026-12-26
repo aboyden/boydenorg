@@ -70,10 +70,12 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
 .open .photo{opacity:1;transition:opacity .5s .2s}
 .gold .photo{object-position:50% 90%}
 @media(min-width:821px){.gold .photo{height:calc(100% - 12.5rem)}}
-.red.open svg,.gold.open svg{opacity:0}
+.red.open svg,.gold.open svg,.teal.open svg{opacity:0}
 .gold.open .paint{color:#fff}
-.red.open::after,.gold.open::after{content:"";position:absolute;inset:0 0 auto;height:4.5rem;background:linear-gradient(#0009,#0000);pointer-events:none}
-@media(max-width:820px){.chip.red.open{height:30.5rem}.chip.gold.open{height:26.5rem}.photo{height:14rem}}
+.red.open::after,.gold.open::after,.teal.open::after{content:"";position:absolute;inset:0 0 auto;height:4.5rem;background:linear-gradient(#0009,#0000);pointer-events:none}
+@media(max-width:820px){.chip.red.open{height:30.5rem}.chip.gold.open,.chip.teal.open{height:26.5rem}.photo{height:14rem}}
+.teal .photo{object-position:45% 45%}
+@media(min-width:821px){.teal .photo{height:calc(100% - 13rem)}}
 /* MG section: both cars and the engine pages under one heading */
 .mg{flex:3 1 0;min-width:0;display:flex;flex-direction:column;transition:flex-grow .65s cubic-bezier(.3,.8,.25,1)}
 .mg:has(.open){flex-grow:6.2}
@@ -136,6 +138,7 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
   </section>
 
   <section class="chip teal">
+    <img class="photo" src="flying/01.jpg" width="1800" height="1012" alt="View from the cockpit on final approach, with the runway ahead" loading="lazy">
     <svg viewBox="0 0 400 400" aria-hidden="true">
       <g transform="translate(82 0) scale(.72 1)"><path d="M176 0h48l166 400H10z" fill="var(--d)"/>
       <g fill="#fff">
@@ -145,7 +148,7 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
       </g></g>
     </svg>
     <h2><button><span class="paint">Bracken</span><span class="name">Flying</span></button></h2>
-    <p class="text">I’m a private pilot in Central Texas, now studying for the instrument rating.</p>
+    <p class="text">I’m a private pilot in Central Texas, now studying for the instrument rating.<a href="flying.html">Flying photos</a></p>
   </section>
 
   <div class="chip tulip"><span class="paint">Sandglow</span></div>

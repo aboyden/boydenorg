@@ -12,6 +12,8 @@ html .page>header h1{font:350 clamp(2.1rem,5.2vw,4.25rem)/1.06 Rosario,"Gill San
 /* Teardown album */
 .album{--h:#8f1a22}
 .album main{max-width:none;margin:0;padding:clamp(1.25rem,4vw,3.5rem) var(--e) 4rem;gap:3rem clamp(.75rem,1.6vw,1.5rem)}.album figcaption{font-size:1rem}
+.album.fly{--h:#a2541d}
+.album figure button:focus-visible{outline-color:#1d2947}
 
 /* Cam card */
 .cam{--h:#8f1a22}
