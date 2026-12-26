@@ -93,7 +93,7 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
   <section class="mg" aria-labelledby="mg">
   <h2 id="mg">MG’s</h2>
   <div class="group">
-  <section class="chip gold open">
+  <section class="chip gold">
     <img class="photo" src="mgb-1972.jpg" width="1700" height="956" alt="The Harvest Gold 1972 MGB parked outside the old Cele Community Center">
     <svg viewBox="0 0 400 400" aria-hidden="true">
       <circle cx="200" cy="200" r="178" fill="none" stroke="var(--d)" stroke-width="24"/>
@@ -161,10 +161,10 @@ footer{padding:1rem var(--edge) 1.1rem;font-size:.9375rem}
   chips.forEach(function(c,i){
     var t=c.querySelector('.text'),b=c.querySelector('button');
     t.id='about-'+i;b.setAttribute('aria-controls',t.id);
-    b.addEventListener('click',function(){open(c)});
+    b.addEventListener('click',function(){open(c.classList.contains('open')?null:c)});
     c.addEventListener('transitionend',function(e){if(e.target===c)measure()});
   });
-  open(chips[0]);addEventListener('resize',measure);
+  open(null);addEventListener('resize',measure);
   if(window.ResizeObserver){var ro=new ResizeObserver(measure);chips.forEach(function(c){ro.observe(c.querySelector('.text'))})}
   if(document.fonts)document.fonts.ready.then(measure);
 
