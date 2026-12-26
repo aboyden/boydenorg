@@ -3,27 +3,24 @@
 /* Every page except the home page: <body class="page"> plus its own class */
 .page{--ink:#1d2947;--gold:#dc9a26;--red:#8f1a22;--br:#a2541d;--e:clamp(1.25rem,4.5vw,4.5rem)}
 html body.page{margin:0;padding:0;background:#fff;color:#000;font-family:Cabin,"Gill Sans",sans-serif;min-height:100vh}
-.page .mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.25rem 3rem;padding:.9rem var(--e);font-size:1.0625rem;line-height:1.5}
-.page .mast .back{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
-.page .mast .back:hover{text-decoration-thickness:2px}.page .mast a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.page .mast nav{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem}.page .mast nav a{color:inherit;text-decoration:none;padding:.35rem 0;border-bottom:4px solid var(--c)}.page .mast nav a:hover{border-bottom-width:7px;margin-bottom:-3px}
-html .page>header{background:var(--h,#fff);color:var(--ht,#000);padding:clamp(1.75rem,6vh,3.75rem) var(--e) clamp(1.75rem,5vh,3rem)}
-html .page>header h1{font:350 clamp(2.4rem,6vw,5.5rem)/.98 Rosario,"Gill Sans",sans-serif;letter-spacing:-.015em;text-align:left;padding:0;margin:0;max-width:19ch;text-wrap:balance}
-.page>.bars{display:grid;grid-template-columns:repeat(5,1fr);height:1.1rem;margin-top:3rem}
-@media(max-width:800px){.page .mast nav{gap:.25rem 1.1rem;font-size:1rem}}
-@media print{.mast,.bars{display:none!important}}
+.page .back{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid currentColor;font:600 1.0625rem/1.5 Cabin,"Gill Sans",sans-serif;margin-bottom:1.75rem}
+.page .back:hover{text-decoration:underline}.page .back:focus-visible{outline:3px solid #fff;outline-offset:3px}
+html .page>header{background:var(--h);color:#fff;padding:clamp(1.25rem,3vw,2.5rem) var(--e) clamp(1.75rem,4vw,3rem)}
+html .page>header h1{font:350 clamp(2.1rem,5.2vw,4.25rem)/1.06 Rosario,"Gill Sans",sans-serif;letter-spacing:-.015em;text-align:left;padding:0;margin:0;max-width:19ch;text-wrap:balance}
+@media print{.page .back{display:none}}
 
 /* Teardown album */
-.album main{max-width:none;margin:0;padding:.5rem var(--e) 2rem;gap:3rem clamp(.75rem,1.6vw,1.5rem)}.album figcaption{font-size:1rem}
+.album{--h:#8f1a22}
+.album main{max-width:none;margin:0;padding:clamp(1.25rem,4vw,3.5rem) var(--e) 4rem;gap:3rem clamp(.75rem,1.6vw,1.5rem)}.album figcaption{font-size:1rem}
 
 /* Cam card */
-.cam{--h:#8f1a22;--ht:#fff}
-.cam .card{margin:clamp(1.5rem,5vh,3.5rem) var(--e) 0;max-width:62rem;padding:0}
+.cam{--h:#8f1a22}
+.cam .card{margin:clamp(1.5rem,5vh,3.5rem) var(--e) 4rem;max-width:62rem;padding:0}
 .cam .notes a{color:inherit}.cam .notes{font-size:1rem}
 .cam .notes h2{font:350 2rem/1.05 Rosario,"Gill Sans",sans-serif;letter-spacing:-.01em;margin-bottom:.9rem}.cam .notes>h2:first-child{margin-top:2rem}.cam .notes>p+h2,.cam .notes>ul+h2{margin-top:2.75rem}
 
 /* Parts pages */
-.parts{--h:#1d2947;--ht:#fff}
+.parts{--h:#1d2947}
 html:root:has(.parts){color-scheme:light;--bg:#fff;--ink:#1d2947;--mut:#565d70;--line:#d5d7de;--gold:#dc9a26;--card:#fff;--blue:#1d2947;--red:#8f1a22;--on:#fff}
 .parts #idx b,.parts .pt .sku{font-family:Cabin,"Gill Sans",sans-serif}.parts #idx b{font-weight:600;font-size:1.0625rem}
 .parts h2,.parts h3{font-family:Rosario,"Gill Sans",sans-serif}.parts main h2{font-weight:350;font-size:2.25rem}.parts #pop h2{font-weight:500}.parts .pt h3{font-family:Cabin,sans-serif}
