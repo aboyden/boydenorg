@@ -23,7 +23,7 @@ html .page>header h1{font:350 clamp(2.1rem,5.2vw,4.25rem)/1.06 Rosario,"Gill San
 
 /* Parts pages */
 .parts{--h:#1d2947}
-html:root:has(.parts){color-scheme:light;--bg:#f1ebd9;--ink:#1d2947;--mut:#565d70;--line:#cfc8b4;--gold:#dc9a26;--card:#fbf8ef;--blue:#1d2947;--red:#8f1a22;--on:#fff}
+html:root:has(.parts){color-scheme:light;--bg:#f1ebd9;--ink:#1d2947;--mut:#565d70;--line:#cfc8b4;--gold:#dc9a26;--card:#f1ebd9;--blue:#1d2947;--red:#8f1a22;--on:#fff}
 .parts #idx b,.parts .pt .sku{font-family:Cabin,"Gill Sans",sans-serif}.parts #idx b{font-weight:600;font-size:1.0625rem}
 .parts h2,.parts h3{font-family:Rosario,"Gill Sans",sans-serif}.parts main h2{font-weight:350;font-size:2.25rem}.parts #pop h2{font-weight:500}.parts .pt h3{font-family:Cabin,sans-serif}
 .parts>header .w{max-width:none;padding:0}.parts>header p{margin:.8rem 0 0;font-size:1.0625rem}.parts>header select{color:#000}
